@@ -1,0 +1,55 @@
+.Body{
+    background-image: url('Background.jpg');
+    background-color: #33CCBB;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+.Container {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px;
+}
+.h1 {
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    font-size: 36px;
+    color: #33CCBB;
+    text-align: center;
+}
+
+.img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border: 3px solid #33CCBB;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.card {
+    cursor: pointer;
+}
+
+.List {
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.5s ease-in-out, visibility 0.5s ease-in-out;
+    margin: 20px auto;
+    width: 80%;
+}
+
+.card:hover .List {
+    opacity: 1;
+    visibility: visible;
+}
+
+.button {
+    background-color: #33CCBB;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: large;
+}
